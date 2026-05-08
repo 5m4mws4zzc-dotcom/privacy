@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Prompt Keeper — 隐私政策</title>
+    <style>
+      body {
+        font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+        max-width: 700px;
+        margin: 40px auto;
+        padding: 0 20px;
+        color: #333;
+        line-height: 1.7;
+      }
+      h1 {
+        font-size: 24px;
+        border-bottom: 2px solid #6366f1;
+        padding-bottom: 10px;
+      }
+      h2 {
+        font-size: 18px;
+        margin-top: 28px;
+      }
+      p,
+      li {
+        font-size: 14px;
+        color: #555;
+      }
+      a {
+        color: #6366f1;
+      }
+      .update {
+        color: #999;
+        font-size: 12px;
+        margin-top: 30px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Prompt Keeper 隐私政策</h1>
+    <p>最后更新：2026年5月8日</p>
+
+    <h2>数据收集</h2>
+    <p>
+      Prompt Keeper
+      <strong>不收集、不存储、不上传任何用户个人信息</strong
+      >。我们不会跟踪您的浏览行为，不会收集您的浏览历史，也不会获取您的个人身份信息。
+    </p>
+
+    <h2>数据存储</h2>
+    <p>
+      用户保存的提示词内容仅存储在浏览器本地（使用 Chrome Storage API —
+      <code>chrome.storage.local</code>）。这些数据：
+    </p>
+    <ul>
+      <li>完全存储在您的设备上</li>
+      <li>不会上传到任何远程服务器</li>
+      <li>不会与第三方共享</li>
+      <li>卸载扩展后数据会被浏览器自动清除</li>
+    </ul>
+
+    <h2>权限使用说明</h2>
+    <ul>
+      <li><strong>storage</strong> — 在浏览器本地存储您保存的提示词数据</li>
+      <li>
+        <strong>activeTab</strong> —
+        仅在您点击扩展图标或使用右键菜单时访问当前页面，用于注入提示词文本
+      </li>
+      <li>
+        <strong>scripting</strong> —
+        向AI对话页面注入内容脚本，实现文本识别和输入框填充功能
+      </li>
+      <li>
+        <strong>contextMenus</strong> — 创建浏览器右键菜单"保存为提示词"选项
+      </li>
+      <li>
+        <strong>host_permissions</strong> —
+        仅在您手动触发操作时访问所列AI平台页面，用于识别消息内容和注入提示词文本
+      </li>
+    </ul>
+
+    <h2>第三方服务</h2>
+    <p>本扩展不集成任何第三方分析、广告或追踪服务。不包含任何第三方 SDK。</p>
+
+    <h2>许可证验证</h2>
+    <p>
+      激活码验证完全在本地浏览器中完成（HMAC-SHA256），不会将您的激活信息发送到任何服务器。
+    </p>
+
+    <h2>儿童隐私</h2>
+    <p>本扩展不面向 13 岁以下儿童，不会故意收集儿童的个人信息。</p>
+
+    <h2>政策更新</h2>
+    <p>我们可能会不时更新本隐私政策。更新后的政策将在本页面发布。</p>
+
+    <h2>联系我们</h2>
+    <p>如有任何关于本隐私政策的问题，请联系：</p>
+    <p><strong>📧 614407591@qq.com</strong></p>
+    <p>
+      或访问：<a href="https://afdian.com/item/e8da175c4a8b11f1ba7652540025c377"
+        >爱发电支持页面</a
+      >
+    </p>
+
+    <div class="update">Prompt Keeper © 2026</div>
+  </body>
+</html>
